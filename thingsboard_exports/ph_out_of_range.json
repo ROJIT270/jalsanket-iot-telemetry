@@ -1,0 +1,55 @@
+{
+  "type": "ALARM",
+  "name": "pH Out of Range",
+  "debugSettings": {
+    "failuresEnabled": true,
+    "allEnabled": false,
+    "allEnabledUntil": 1795437049644
+  },
+  "configurationVersion": 0,
+  "configuration": {
+    "type": "ALARM",
+    "output": null,
+    "arguments": {
+      "ph": {
+        "refEntityKey": {
+          "key": "ph",
+          "type": "TS_LATEST"
+        },
+        "defaultValue": ""
+      }
+    },
+    "createRules": {
+      "CRITICAL": {
+        "condition": {
+          "type": "SIMPLE",
+          "expression": {
+            "type": "TBEL",
+            "expression": "return ph < 6.5 || ph > 8.5;"
+          },
+          "schedule": null
+        },
+        "alarmDetails": null,
+        "dashboardId": null
+      }
+    },
+    "clearRule": {
+      "condition": {
+        "type": "SIMPLE",
+        "expression": {
+          "type": "TBEL",
+          "expression": "return ph >= 6.7 && ph <= 8.3;"
+        },
+        "schedule": null
+      },
+      "alarmDetails": null,
+      "dashboardId": null
+    },
+    "propagate": false,
+    "propagateToOwner": false,
+    "propagateToOwnerHierarchy": false,
+    "propagateToTenant": false,
+    "propagateRelationTypes": null
+  },
+  "additionalInfo": {}
+}

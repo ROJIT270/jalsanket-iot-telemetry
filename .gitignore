@@ -1,0 +1,42 @@
+# Environment variables & TLS/MQTT secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Project-specific local, academic, and scratch files
+ToIgnore/
+logs/
+*.log
+Group_Info_and_Appendix_A.txt
+
+# Local databases / runtime dumps (uncomment if data/ has large raw exports)
+*.db
+*.sqlite
+*.sqlite3
+# data/
+
+# Academic report drafts / extra media (uncomment if you don't want them public)
+# manuscript/
+# Pictures/
+
+# Editors & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
